@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# never commit secrets or raw run dumps
+.env
+*.salt
+kaggle.json
+metanova_report_*.json
+*.run.json
+results_*.zip
